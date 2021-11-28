@@ -20,7 +20,7 @@ It is advisable to choose a few words depending on the assignment. A busy studen
 Maintain a consistency in tone
 The flow of thoughts in your paragraphs is essential as it makes it easy for the reader to follow your process. Break the text into shorter and regular sentences to maintain coherency. Use synonyms to change the meaning of a sentence and get it differently.
 
-f
+Useful Resources:
 
 [How to Paraphrase Your Work](https://www.webcomics.it/camilabiffle007/2021/05/20/ciao-mondo/)
 
